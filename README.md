@@ -24,6 +24,8 @@ legacy/                 통합 전 정적 지도 서비스 원본(seed_stores �
 
 ## 로컬 실행
 
+> 수집한 혜택·가맹점 데이터(`data/`의 혜택 CSV·JSON, `app/data/local_benefits.json`, `benefits*.json`, `local_currency_merchants.json`, `data.js`)는 저장소에 포함하지 않는다. 시드 스크립트(`init_all`)와 Docker 빌드는 이 파일들을 직접 준비해야 동작한다.
+
 ### 1) 백엔드
 ```powershell
 pip install --only-binary=:all: -r requirements.txt
